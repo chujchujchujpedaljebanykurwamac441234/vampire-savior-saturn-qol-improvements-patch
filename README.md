@@ -13,8 +13,7 @@ Current version: **v15**
 
 ### Button config (OPTION MODE and pause menu)
 - BUTTON CONFIG has 9 rows: LP, MP, HP, LK, MK, HK, DARK FORCE 1, DARK FORCE 2,
-  FRIENDSHIP. (Btw, I have no idea why there are two separate inputs for Dark Force activation. 
-  One is a macro for MP+MK, the other is for HP+HK combination.)
+  FRIENDSHIP. (This change was the reason to make this patch. The original system did not allow to assign any actions to L and R buttons, other than Dark Force and Taunt. It made this port unplayable in case of controlers other than the original saturn ones being used, such as contemporary hitboxes with Xbox/Playstation button layout. One can now use all buttons for all actions, with obvious exception of Start button. Btw, I have no idea why there are two separate inputs for Dark Force activation. One is a macro for MP+MK, the other is for HP+HK combination. Both activate Dark Mode. Maybe its useful for some niche negative edge inputs?)
 - To assign a row, put the cursor on it and press any of X, Y, Z, A, B, C, **L
   or R**. If another row already uses that button, the two rows swap.
 - To clear a row, hold **RIGHT** for about 1 second. (This behavior is based on how contemporary fighters clear bindings)
