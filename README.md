@@ -1,3 +1,5 @@
+Note:This patch is 100% vibecoded
+
 # Vampire Savior - QOL improvements patch
 
 A quality-of-life patch for **Vampire Savior (Japan)** on the **Sega Saturn**
