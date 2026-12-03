@@ -1,4 +1,4 @@
-Note:This patch is 100% vibecoded
+⚠️ Note: This patch is 100% vibecoded ⚠️
 
 # Vampire Savior - QOL improvements patch
 
