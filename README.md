@@ -17,6 +17,7 @@ Current version: **v15**
 - To assign a row, put the cursor on it and press any of X, Y, Z, A, B, C, **L
   or R**. If another row already uses that button, the two rows swap.
 - To clear a row, hold **RIGHT** for about 1 second. (This behavior is based on how contemporary fighters clear bindings)
+- The same screen is used in the pause menu.
 - Existing save data keeps working: the factory default layout means the same
   thing in the new format.
 
