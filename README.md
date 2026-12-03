@@ -13,35 +13,36 @@ Current version: **v15**
 
 ### Button config (OPTION MODE and pause menu)
 - BUTTON CONFIG has 9 rows: LP, MP, HP, LK, MK, HK, DARK FORCE 1, DARK FORCE 2,
-  FRIENDSHIP.
+  FRIENDSHIP. (Btw, I have no idea why there are two separate inputs for Dark Force activation. 
+  One is a makro for MP+MK, the other is for HP+HK combination.)
 - To assign a row, put the cursor on it and press any of X, Y, Z, A, B, C, **L
   or R**. If another row already uses that button, the two rows swap.
-- To clear a row, hold **RIGHT** for about 1 second.
+- To clear a row, hold **RIGHT** for about 1 second. (This behavior is based on how contemporary fighters clear bindings)
 - Existing save data keeps working: the factory default layout means the same
   thing in the new format.
 
 ### Character select
 - The NORMAL / TURBO / AUTO prompt after picking a character is gone. Game
-  speed is set once in OPTION MODE → SPEED.
+  speed is set once in OPTION MODE → SPEED. (This change was made due to my habit of mashing buttons on character select, resulting in accidental selection of Normal mode, which no one plays)
 - The colour is chosen by the **attack** assigned to the button you press, as
-  on the arcade machine. L and R pick colours too when they hold attacks.
-- The secret character codes that used L now use **START**.
+  on the arcade machine. L and R pick colours too when they hold attacks. (This change was made to make it easier to play for people used to playing vampire on fightcade)
+- The secret character codes that used L now use **START**. (I checked this on Shadow, but I don't know if it works on other characters. Let me know if you find any issues here)
 
 ### VERSUS
 - The handicap question is skipped (the default handicap is used) and the
-  handicap stars are hidden.
+  handicap stars are hidden. (No one uses handicap, and risk of accidentaly changing it on character select made it obvious to me that this feature has to be removed)
 - Stage select: **START** starts and stops the random roulette. Any attack
-  button, including L and R, stops it at once and picks the stage.
+  button, including L and R, stops it at once and picks the stage. (This change has been done to make the random stage select quicker than it was originally)
 - On the result screen, **CONTINUE** is the first option and always the
-  default. SELECT is second.
+  default. SELECT is second. (This change was made to make it easier to start a new round during prolonged play sessions)
 
 ### OPTION MODE
 - TURBO SPEED is renamed **SPEED**, with the values NORMAL, TURBO, TURBO+1,
   TURBO+2 and TURBO+3. NORMAL is a new level with no turbo. TURBO is the
   default and matches the original turbo speed. TURBO+3 is now faster than
-  TURBO+2.
+  TURBO+2. (No one is using other speeds than TURBO anyway, but I thought names like that are more transparent than star icons)
 - The name of an option (SPEED, DAMAGE GAUGE) changes colour when its value
-  differs from the factory default.
+  differs from the factory default. (This change makes it easier to determine if none of the settings have been changed by accident)
 - A save that had a non-default TURBO SPEED shows one step lower after
   patching. Set it once again.
 
